@@ -1,0 +1,15 @@
+#include "RCC.h"
+
+static const uint8_t AHB_Prescaler[16] = {0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3, 4, 6, 7, 8, 9};
+static const uint8_t APB_Prescaler[8] = {0, 0, 0, 0, 1, 2, 3, 4};
+
+/**
+  * @brief  Aktif sistem saat frekansini (SYSCLK) dondurur.
+  * @retval SYSCLK frekansi (Hz)
+*/
+
+uint32_t RCC_GetSystemClock	(void)
+{
+	uint32_t sysClock = 0U;
+	uint32_t clkSource = (uint8_t)((RCC->CFGR >> 2) & 0x3U);
+}

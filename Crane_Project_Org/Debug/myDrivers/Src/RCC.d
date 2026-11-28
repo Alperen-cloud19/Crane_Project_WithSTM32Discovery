@@ -1,1 +1,7 @@
-myDrivers/Src/RCC.o: ../myDrivers/Src/RCC.c
+myDrivers/Src/RCC.o: ../myDrivers/Src/RCC.c \
+ C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h \
+ C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h \
+ C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:

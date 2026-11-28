@@ -59,3 +59,392 @@ Finished building: default.size.stdout
  
 Finished building: Crane_Project_Org.list
  
+22:09:11 **** Clean-only build of configuration Debug for project Crane_Project_Org ****
+make -j12 clean 
+rm -rf ./myDrivers/Src/ADC.cyclo ./myDrivers/Src/ADC.d ./myDrivers/Src/ADC.o ./myDrivers/Src/ADC.su ./myDrivers/Src/GPIO.cyclo ./myDrivers/Src/GPIO.d ./myDrivers/Src/GPIO.o ./myDrivers/Src/GPIO.su ./myDrivers/Src/RCC.cyclo ./myDrivers/Src/RCC.d ./myDrivers/Src/RCC.o ./myDrivers/Src/RCC.su ./myDrivers/Src/TIM.cyclo ./myDrivers/Src/TIM.d ./myDrivers/Src/TIM.o ./myDrivers/Src/TIM.su
+rm -rf ./Startup/startup_stm32f407vgtx.d ./Startup/startup_stm32f407vgtx.o
+rm -rf ./Src/main.cyclo ./Src/main.d ./Src/main.o ./Src/main.su ./Src/syscalls.cyclo ./Src/syscalls.d ./Src/syscalls.o ./Src/syscalls.su ./Src/sysmem.cyclo ./Src/sysmem.d ./Src/sysmem.o ./Src/sysmem.su
+rm -rf Crane_Project_Org.elf Crane_Project_Org.list Crane_Project_Org.map default.size.stdout
+ 
+22:09:11 **** Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../myDrivers/Src/ADC.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/ADC.d" -MT"myDrivers/Src/ADC.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/ADC.o"
+arm-none-eabi-gcc "../myDrivers/Src/GPIO.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/GPIO.d" -MT"myDrivers/Src/GPIO.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/GPIO.o"
+arm-none-eabi-gcc "../myDrivers/Src/RCC.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/RCC.d" -MT"myDrivers/Src/RCC.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/RCC.o"
+arm-none-eabi-gcc "../myDrivers/Src/TIM.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/TIM.d" -MT"myDrivers/Src/TIM.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/TIM.o"
+arm-none-eabi-gcc -mcpu=cortex-m4 -g3 -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Startup/startup_stm32f407vgtx.d" -MT"Startup/startup_stm32f407vgtx.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Startup/startup_stm32f407vgtx.o" "../Startup/startup_stm32f407vgtx.s"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc "../Src/syscalls.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/syscalls.d" -MT"Src/syscalls.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/syscalls.o"
+arm-none-eabi-gcc "../Src/sysmem.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/sysmem.d" -MT"Src/sysmem.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/sysmem.o"
+In file included from ../myDrivers/Src/RCC.c:1:
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:50:9: error: macro "SET_BIT" requires 2 arguments, but only 1 given
+   50 | SET_BIT()
+      |         ^
+In file included from ../Src/main.c:1:
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:50:9: error: macro "SET_BIT" requires 2 arguments, but only 1 given
+   50 | SET_BIT()
+      |         ^
+In file included from C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:4:
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:13: note: macro "SET_BIT" defined here
+   13 | #define SET_BIT(REG,BIT)                        ((REG) |= (BIT))
+      | 
+In file included from C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:4:
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:13: note: macro "SET_BIT" defined here
+   13 | #define SET_BIT(REG,BIT)                        ((REG) |= (BIT))
+      | 
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:50:8: error: expected ';' before 'static'
+   50 | SET_BIT()
+      |        ^
+      |        ;
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:50:8: error: expected ';' before 'volatile'
+   50 | SET_BIT()
+      |        ^
+      |        ;
+../Src/main.c: In function 'main':
+../Src/main.c:9:9: warning: implicit declaration of function 'RCC_GPIOA_CLK_ENABLE'; did you mean 'RCC_GPIOA_CLOCK_ENABLE'? [-Wimplicit-function-declaration]
+    9 |         RCC_GPIOA_CLK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~
+      |         RCC_GPIOA_CLOCK_ENABLE
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:18:104: error: 'templeReg' undeclared (first use in this function)
+   18 |                                                                                                 UNUSED(templeReg);              \
+      |                                                                                                        ^~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:16:64: note: in definition of macro 'UNUSED'
+   16 | #define UNUSED(x)                                       (void)(x)
+      |                                                                ^
+../Src/main.c:10:9: note: in expansion of macro 'RCC_GPIOD_CLOCK_ENABLE'
+   10 |         RCC_GPIOD_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:18:104: note: each undeclared identifier is reported only once for each function it appears in
+   18 |                                                                                                 UNUSED(templeReg);              \
+      |                                                                                                        ^~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:16:64: note: in definition of macro 'UNUSED'
+   16 | #define UNUSED(x)                                       (void)(x)
+      |                                                                ^
+../Src/main.c:10:9: note: in expansion of macro 'RCC_GPIOD_CLOCK_ENABLE'
+   10 |         RCC_GPIOD_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:15:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   15 | #define RCC_GPIOD_CLOCK_ENABLE()                        do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:10:9: note: in expansion of macro 'RCC_GPIOD_CLOCK_ENABLE'
+   10 |         RCC_GPIOD_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:20:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   20 | #define RCC_TIM3_CLOCK_ENABLE()                         do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:11:9: note: in expansion of macro 'RCC_TIM3_CLOCK_ENABLE'
+   11 |         RCC_TIM3_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:25:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   25 | #define RCC_TIM6_CLOCK_ENABLE()                         do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:12:9: note: in expansion of macro 'RCC_TIM6_CLOCK_ENABLE'
+   12 |         RCC_TIM6_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+make: *** [myDrivers/Src/subdir.mk:28: myDrivers/Src/RCC.o] Error 1
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:30:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   30 | #define RCC_ADC1_CLOCK_ENABLE()                         do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:13:9: note: in expansion of macro 'RCC_ADC1_CLOCK_ENABLE'
+   13 |         RCC_ADC1_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+make: *** Waiting for unfinished jobs....
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+22:09:30 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../myDrivers/Src/RCC.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/RCC.d" -MT"myDrivers/Src/RCC.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/RCC.o"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+In file included from ../myDrivers/Src/RCC.c:1:
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:50:9: error: macro "SET_BIT" requires 2 arguments, but only 1 given
+   50 | SET_BIT()
+      |         ^
+In file included from C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:4:
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:13: note: macro "SET_BIT" defined here
+   13 | #define SET_BIT(REG,BIT)                        ((REG) |= (BIT))
+      | 
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:50:8: error: expected ';' before 'static'
+   50 | SET_BIT()
+      |        ^
+      |        ;
+make: *** [myDrivers/Src/subdir.mk:28: myDrivers/Src/RCC.o] Error 1
+make: *** Waiting for unfinished jobs....
+In file included from ../Src/main.c:1:
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:50:9: error: macro "SET_BIT" requires 2 arguments, but only 1 given
+   50 | SET_BIT()
+      |         ^
+In file included from C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:4:
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:13: note: macro "SET_BIT" defined here
+   13 | #define SET_BIT(REG,BIT)                        ((REG) |= (BIT))
+      | 
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:50:8: error: expected ';' before 'volatile'
+   50 | SET_BIT()
+      |        ^
+      |        ;
+../Src/main.c: In function 'main':
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:13:104: error: 'templeReg' undeclared (first use in this function)
+   13 |                                                                                                 UNUSED(templeReg);              \
+      |                                                                                                        ^~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:16:64: note: in definition of macro 'UNUSED'
+   16 | #define UNUSED(x)                                       (void)(x)
+      |                                                                ^
+../Src/main.c:9:9: note: in expansion of macro 'RCC_GPIOA_CLOCK_ENABLE'
+    9 |         RCC_GPIOA_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:13:104: note: each undeclared identifier is reported only once for each function it appears in
+   13 |                                                                                                 UNUSED(templeReg);              \
+      |                                                                                                        ^~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:16:64: note: in definition of macro 'UNUSED'
+   16 | #define UNUSED(x)                                       (void)(x)
+      |                                                                ^
+../Src/main.c:9:9: note: in expansion of macro 'RCC_GPIOA_CLOCK_ENABLE'
+    9 |         RCC_GPIOA_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:10:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   10 | #define RCC_GPIOA_CLOCK_ENABLE()                        do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:9:9: note: in expansion of macro 'RCC_GPIOA_CLOCK_ENABLE'
+    9 |         RCC_GPIOA_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:15:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   15 | #define RCC_GPIOD_CLOCK_ENABLE()                        do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:10:9: note: in expansion of macro 'RCC_GPIOD_CLOCK_ENABLE'
+   10 |         RCC_GPIOD_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:20:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   20 | #define RCC_TIM3_CLOCK_ENABLE()                         do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:11:9: note: in expansion of macro 'RCC_TIM3_CLOCK_ENABLE'
+   11 |         RCC_TIM3_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:25:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   25 | #define RCC_TIM6_CLOCK_ENABLE()                         do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:12:9: note: in expansion of macro 'RCC_TIM6_CLOCK_ENABLE'
+   12 |         RCC_TIM6_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:30:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   30 | #define RCC_ADC1_CLOCK_ENABLE()                         do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:13:9: note: in expansion of macro 'RCC_ADC1_CLOCK_ENABLE'
+   13 |         RCC_ADC1_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+22:09:34 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../myDrivers/Src/RCC.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/RCC.d" -MT"myDrivers/Src/RCC.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/RCC.o"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+In file included from ../myDrivers/Src/RCC.c:1:
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:50:9: error: macro "SET_BIT" requires 2 arguments, but only 1 given
+   50 | SET_BIT()
+      |         ^
+In file included from C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:4:
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:13: note: macro "SET_BIT" defined here
+   13 | #define SET_BIT(REG,BIT)                        ((REG) |= (BIT))
+      | 
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:50:8: error: expected ';' before 'static'
+   50 | SET_BIT()
+      |        ^
+      |        ;
+make: *** [myDrivers/Src/subdir.mk:28: myDrivers/Src/RCC.o] Error 1
+make: *** Waiting for unfinished jobs....
+In file included from ../Src/main.c:1:
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:50:9: error: macro "SET_BIT" requires 2 arguments, but only 1 given
+   50 | SET_BIT()
+      |         ^
+In file included from C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:4:
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:13: note: macro "SET_BIT" defined here
+   13 | #define SET_BIT(REG,BIT)                        ((REG) |= (BIT))
+      | 
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:50:8: error: expected ';' before 'volatile'
+   50 | SET_BIT()
+      |        ^
+      |        ;
+../Src/main.c: In function 'main':
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:13:104: error: 'templeReg' undeclared (first use in this function)
+   13 |                                                                                                 UNUSED(templeReg);              \
+      |                                                                                                        ^~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:16:64: note: in definition of macro 'UNUSED'
+   16 | #define UNUSED(x)                                       (void)(x)
+      |                                                                ^
+../Src/main.c:9:9: note: in expansion of macro 'RCC_GPIOA_CLOCK_ENABLE'
+    9 |         RCC_GPIOA_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:13:104: note: each undeclared identifier is reported only once for each function it appears in
+   13 |                                                                                                 UNUSED(templeReg);              \
+      |                                                                                                        ^~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:16:64: note: in definition of macro 'UNUSED'
+   16 | #define UNUSED(x)                                       (void)(x)
+      |                                                                ^
+../Src/main.c:9:9: note: in expansion of macro 'RCC_GPIOA_CLOCK_ENABLE'
+    9 |         RCC_GPIOA_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:10:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   10 | #define RCC_GPIOA_CLOCK_ENABLE()                        do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:9:9: note: in expansion of macro 'RCC_GPIOA_CLOCK_ENABLE'
+    9 |         RCC_GPIOA_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:15:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   15 | #define RCC_GPIOD_CLOCK_ENABLE()                        do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:10:9: note: in expansion of macro 'RCC_GPIOD_CLOCK_ENABLE'
+   10 |         RCC_GPIOD_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:20:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   20 | #define RCC_TIM3_CLOCK_ENABLE()                         do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:11:9: note: in expansion of macro 'RCC_TIM3_CLOCK_ENABLE'
+   11 |         RCC_TIM3_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:25:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   25 | #define RCC_TIM6_CLOCK_ENABLE()                         do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:12:9: note: in expansion of macro 'RCC_TIM6_CLOCK_ENABLE'
+   12 |         RCC_TIM6_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:30:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   30 | #define RCC_ADC1_CLOCK_ENABLE()                         do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:13:9: note: in expansion of macro 'RCC_ADC1_CLOCK_ENABLE'
+   13 |         RCC_ADC1_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+22:10:00 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../myDrivers/Src/RCC.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/RCC.d" -MT"myDrivers/Src/RCC.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/RCC.o"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+In file included from C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:4,
+                 from ../Src/main.c:1:
+../Src/main.c: In function 'main':
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:13:104: error: 'templeReg' undeclared (first use in this function)
+   13 |                                                                                                 UNUSED(templeReg);              \
+      |                                                                                                        ^~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:16:64: note: in definition of macro 'UNUSED'
+   16 | #define UNUSED(x)                                       (void)(x)
+      |                                                                ^
+../Src/main.c:9:9: note: in expansion of macro 'RCC_GPIOA_CLOCK_ENABLE'
+    9 |         RCC_GPIOA_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:13:104: note: each undeclared identifier is reported only once for each function it appears in
+   13 |                                                                                                 UNUSED(templeReg);              \
+      |                                                                                                        ^~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:16:64: note: in definition of macro 'UNUSED'
+   16 | #define UNUSED(x)                                       (void)(x)
+      |                                                                ^
+../Src/main.c:9:9: note: in expansion of macro 'RCC_GPIOA_CLOCK_ENABLE'
+    9 |         RCC_GPIOA_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:10:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   10 | #define RCC_GPIOA_CLOCK_ENABLE()                        do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:9:9: note: in expansion of macro 'RCC_GPIOA_CLOCK_ENABLE'
+    9 |         RCC_GPIOA_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:15:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   15 | #define RCC_GPIOD_CLOCK_ENABLE()                        do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:10:9: note: in expansion of macro 'RCC_GPIOD_CLOCK_ENABLE'
+   10 |         RCC_GPIOD_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:20:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   20 | #define RCC_TIM3_CLOCK_ENABLE()                         do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:11:9: note: in expansion of macro 'RCC_TIM3_CLOCK_ENABLE'
+   11 |         RCC_TIM3_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:25:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   25 | #define RCC_TIM6_CLOCK_ENABLE()                         do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:12:9: note: in expansion of macro 'RCC_TIM6_CLOCK_ENABLE'
+   12 |         RCC_TIM6_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:30:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   30 | #define RCC_ADC1_CLOCK_ENABLE()                         do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:13:9: note: in expansion of macro 'RCC_ADC1_CLOCK_ENABLE'
+   13 |         RCC_ADC1_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+22:10:50 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../myDrivers/Src/RCC.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/RCC.d" -MT"myDrivers/Src/RCC.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/RCC.o"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+In file included from C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:4,
+                 from ../Src/main.c:1:
+../Src/main.c: In function 'main':
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:33:104: error: 'templeReg' undeclared (first use in this function)
+   33 |                                                                                                 UNUSED(templeReg);              \
+      |                                                                                                        ^~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:16:64: note: in definition of macro 'UNUSED'
+   16 | #define UNUSED(x)                                       (void)(x)
+      |                                                                ^
+../Src/main.c:13:9: note: in expansion of macro 'RCC_ADC1_CLOCK_ENABLE'
+   13 |         RCC_ADC1_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:33:104: note: each undeclared identifier is reported only once for each function it appears in
+   33 |                                                                                                 UNUSED(templeReg);              \
+      |                                                                                                        ^~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/stm32f407xx.h:16:64: note: in definition of macro 'UNUSED'
+   16 | #define UNUSED(x)                                       (void)(x)
+      |                                                                ^
+../Src/main.c:13:9: note: in expansion of macro 'RCC_ADC1_CLOCK_ENABLE'
+   13 |         RCC_ADC1_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc/RCC.h:30:74: warning: variable 'tempValue' set but not used [-Wunused-but-set-variable]
+   30 | #define RCC_ADC1_CLOCK_ENABLE()                         do{     uint32_t tempValue = 0; \
+      |                                                                          ^~~~~~~~~
+../Src/main.c:13:9: note: in expansion of macro 'RCC_ADC1_CLOCK_ENABLE'
+   13 |         RCC_ADC1_CLOCK_ENABLE();
+      |         ^~~~~~~~~~~~~~~~~~~~~
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+22:11:03 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../myDrivers/Src/RCC.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/RCC.d" -MT"myDrivers/Src/RCC.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/RCC.o"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Crane_Project_Org.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\Crane_Project_Org\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Crane_Project_Org.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Crane_Project_Org.elf
+ 
+arm-none-eabi-size  Crane_Project_Org.elf 
+arm-none-eabi-objdump -h -S Crane_Project_Org.elf  > "Crane_Project_Org.list"
+   text	   data	    bss	    dec	    hex	filename
+    968	      0	   1576	   2544	    9f0	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+Finished building: Crane_Project_Org.list
+ 
+22:12:23 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-size  Crane_Project_Org.elf 
+   text	   data	    bss	    dec	    hex	filename
+    968	      0	   1576	   2544	    9f0	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+22:12:29 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-size  Crane_Project_Org.elf 
+   text	   data	    bss	    dec	    hex	filename
+    968	      0	   1576	   2544	    9f0	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+22:14:08 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-size  Crane_Project_Org.elf 
+   text	   data	    bss	    dec	    hex	filename
+    968	      0	   1576	   2544	    9f0	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+22:14:41 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-size  Crane_Project_Org.elf 
+   text	   data	    bss	    dec	    hex	filename
+    968	      0	   1576	   2544	    9f0	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
