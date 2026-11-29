@@ -79,6 +79,7 @@ Discarded input sections
  .group         0x00000000        0xc ./Src/main.o
  .group         0x00000000        0xc ./Src/main.o
  .group         0x00000000        0xc ./Src/main.o
+ .group         0x00000000        0xc ./Src/main.o
  .text          0x00000000        0x0 ./Src/main.o
  .data          0x00000000        0x0 ./Src/main.o
  .bss           0x00000000        0x0 ./Src/main.o
@@ -341,6 +342,7 @@ Discarded input sections
  .group         0x00000000        0xc ./myDrivers/Src/RCC.o
  .group         0x00000000        0xc ./myDrivers/Src/RCC.o
  .group         0x00000000        0xc ./myDrivers/Src/RCC.o
+ .group         0x00000000        0xc ./myDrivers/Src/RCC.o
  .text          0x00000000        0x0 ./myDrivers/Src/RCC.o
  .data          0x00000000        0x0 ./myDrivers/Src/RCC.o
  .bss           0x00000000        0x0 ./myDrivers/Src/RCC.o
@@ -374,7 +376,8 @@ Discarded input sections
  .debug_macro   0x00000000       0x10 ./myDrivers/Src/RCC.o
  .debug_macro   0x00000000       0x3c ./myDrivers/Src/RCC.o
  .debug_macro   0x00000000       0x20 ./myDrivers/Src/RCC.o
- .debug_macro   0x00000000       0xdc ./myDrivers/Src/RCC.o
+ .debug_macro   0x00000000       0xf4 ./myDrivers/Src/RCC.o
+ .debug_macro   0x00000000      0x118 ./myDrivers/Src/RCC.o
  .debug_macro   0x00000000       0x40 ./myDrivers/Src/RCC.o
  .group         0x00000000        0xc ./myDrivers/Src/TIM.o
  .text          0x00000000        0x0 ./myDrivers/Src/TIM.o
@@ -964,46 +967,47 @@ LOAD C:/ST/STM32CubeIDE_1.18.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.ext
  .debug_rnglists
                 0x0000002d       0x25 ./myDrivers/Src/RCC.o
 
-.debug_macro    0x00000000     0x1ca0
- .debug_macro   0x00000000      0x15d ./Src/main.o
- .debug_macro   0x0000015d      0xae4 ./Src/main.o
- .debug_macro   0x00000c41       0x22 ./Src/main.o
- .debug_macro   0x00000c63       0x8e ./Src/main.o
- .debug_macro   0x00000cf1       0x51 ./Src/main.o
- .debug_macro   0x00000d42      0x103 ./Src/main.o
- .debug_macro   0x00000e45       0x6a ./Src/main.o
- .debug_macro   0x00000eaf      0x1df ./Src/main.o
- .debug_macro   0x0000108e       0x61 ./Src/main.o
- .debug_macro   0x000010ef       0x2a ./Src/main.o
- .debug_macro   0x00001119       0x43 ./Src/main.o
- .debug_macro   0x0000115c       0x34 ./Src/main.o
- .debug_macro   0x00001190      0x190 ./Src/main.o
- .debug_macro   0x00001320      0x370 ./Src/main.o
- .debug_macro   0x00001690       0x16 ./Src/main.o
- .debug_macro   0x000016a6       0x4a ./Src/main.o
- .debug_macro   0x000016f0       0x34 ./Src/main.o
- .debug_macro   0x00001724       0x10 ./Src/main.o
- .debug_macro   0x00001734       0x58 ./Src/main.o
- .debug_macro   0x0000178c       0x8e ./Src/main.o
- .debug_macro   0x0000181a       0x1c ./Src/main.o
- .debug_macro   0x00001836      0x185 ./Src/main.o
- .debug_macro   0x000019bb       0x10 ./Src/main.o
- .debug_macro   0x000019cb       0x3c ./Src/main.o
- .debug_macro   0x00001a07       0x20 ./Src/main.o
- .debug_macro   0x00001a27       0xdc ./Src/main.o
- .debug_macro   0x00001b03       0x40 ./Src/main.o
- .debug_macro   0x00001b43      0x15d ./myDrivers/Src/RCC.o
+.debug_macro    0x00000000     0x1df8
+ .debug_macro   0x00000000      0x171 ./Src/main.o
+ .debug_macro   0x00000171      0xae4 ./Src/main.o
+ .debug_macro   0x00000c55       0x22 ./Src/main.o
+ .debug_macro   0x00000c77       0x8e ./Src/main.o
+ .debug_macro   0x00000d05       0x51 ./Src/main.o
+ .debug_macro   0x00000d56      0x103 ./Src/main.o
+ .debug_macro   0x00000e59       0x6a ./Src/main.o
+ .debug_macro   0x00000ec3      0x1df ./Src/main.o
+ .debug_macro   0x000010a2       0x61 ./Src/main.o
+ .debug_macro   0x00001103       0x2a ./Src/main.o
+ .debug_macro   0x0000112d       0x43 ./Src/main.o
+ .debug_macro   0x00001170       0x34 ./Src/main.o
+ .debug_macro   0x000011a4      0x190 ./Src/main.o
+ .debug_macro   0x00001334      0x370 ./Src/main.o
+ .debug_macro   0x000016a4       0x16 ./Src/main.o
+ .debug_macro   0x000016ba       0x4a ./Src/main.o
+ .debug_macro   0x00001704       0x34 ./Src/main.o
+ .debug_macro   0x00001738       0x10 ./Src/main.o
+ .debug_macro   0x00001748       0x58 ./Src/main.o
+ .debug_macro   0x000017a0       0x8e ./Src/main.o
+ .debug_macro   0x0000182e       0x1c ./Src/main.o
+ .debug_macro   0x0000184a      0x185 ./Src/main.o
+ .debug_macro   0x000019cf       0x10 ./Src/main.o
+ .debug_macro   0x000019df       0x3c ./Src/main.o
+ .debug_macro   0x00001a1b       0x20 ./Src/main.o
+ .debug_macro   0x00001a3b       0xf4 ./Src/main.o
+ .debug_macro   0x00001b2f      0x118 ./Src/main.o
+ .debug_macro   0x00001c47       0x40 ./Src/main.o
+ .debug_macro   0x00001c87      0x171 ./myDrivers/Src/RCC.o
 
-.debug_line     0x00000000      0xcfa
- .debug_line    0x00000000      0x5f5 ./Src/main.o
- .debug_line    0x000005f5       0x7b ./Startup/startup_stm32f407vgtx.o
- .debug_line    0x00000670      0x68a ./myDrivers/Src/RCC.o
+.debug_line     0x00000000      0xd0e
+ .debug_line    0x00000000      0x5ff ./Src/main.o
+ .debug_line    0x000005ff       0x7b ./Startup/startup_stm32f407vgtx.o
+ .debug_line    0x0000067a      0x694 ./myDrivers/Src/RCC.o
 
-.debug_str      0x00000000     0x7de5
- .debug_str     0x00000000     0x7de5 ./Src/main.o
-                               0x7ef8 (size before relaxing)
- .debug_str     0x00007de5       0x8b ./Startup/startup_stm32f407vgtx.o
- .debug_str     0x00007de5     0x7f75 ./myDrivers/Src/RCC.o
+.debug_str      0x00000000     0x81f2
+ .debug_str     0x00000000     0x81f2 ./Src/main.o
+                               0x8305 (size before relaxing)
+ .debug_str     0x000081f2       0x8b ./Startup/startup_stm32f407vgtx.o
+ .debug_str     0x000081f2     0x8382 ./myDrivers/Src/RCC.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 ./Src/main.o
