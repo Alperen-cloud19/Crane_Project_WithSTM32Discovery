@@ -493,3 +493,65 @@ Finished building: default.size.stdout
  
 Finished building: Crane_Project_Org.list
  
+23:08:49 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../myDrivers/Src/GPIO.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/GPIO.d" -MT"myDrivers/Src/GPIO.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/GPIO.o"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:22:15: error: 'true' undeclared (first use in this function)
+   22 |         while(true)
+      |               ^~~~
+../Src/main.c:2:1: note: 'true' is defined in header '<stdbool.h>'; did you forget to '#include <stdbool.h>'?
+    1 | #include "RCC.h"
+  +++ |+#include <stdbool.h>
+    2 | #include <stdint.h>
+../Src/main.c:22:15: note: each undeclared identifier is reported only once for each function it appears in
+   22 |         while(true)
+      |               ^~~~
+../Src/main.c:24:53: error: 'GPIO_PIN13' undeclared (first use in this function); did you mean 'GPIO_PIN_3'?
+   24 |                 GPIO_TogglePin(GPIOD, GPIO_PIN_12 | GPIO_PIN13 | GPIO_PIN_14 | GPIO_PIN_15);
+      |                                                     ^~~~~~~~~~
+      |                                                     GPIO_PIN_3
+../myDrivers/Src/GPIO.c: In function 'GPIO_Init':
+../myDrivers/Src/GPIO.c:22:52: warning: suggest parentheses around comparison in operand of '|' [-Wparentheses]
+   22 |                         if(GPIO_ConfigStruct->Mode == GPIO_OUTPUT_MODE | GPIO_ConfigStruct->Mode == GPIO_AF_MODE)
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+23:09:16 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:22:15: error: 'true' undeclared (first use in this function)
+   22 |         while(true)
+      |               ^~~~
+../Src/main.c:2:1: note: 'true' is defined in header '<stdbool.h>'; did you forget to '#include <stdbool.h>'?
+    1 | #include "RCC.h"
+  +++ |+#include <stdbool.h>
+    2 | #include <stdint.h>
+../Src/main.c:22:15: note: each undeclared identifier is reported only once for each function it appears in
+   22 |         while(true)
+      |               ^~~~
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+23:09:55 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Crane_Project_Org.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\Crane_Project_Org\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Crane_Project_Org.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Crane_Project_Org.elf
+ 
+arm-none-eabi-size  Crane_Project_Org.elf 
+arm-none-eabi-objdump -h -S Crane_Project_Org.elf  > "Crane_Project_Org.list"
+   text	   data	    bss	    dec	    hex	filename
+   1516	      0	   1576	   3092	    c14	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+Finished building: Crane_Project_Org.list
+ 
+23:10:09 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-size  Crane_Project_Org.elf 
+   text	   data	    bss	    dec	    hex	filename
+   1516	      0	   1576	   3092	    c14	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 

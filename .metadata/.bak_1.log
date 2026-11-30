@@ -1,4 +1,4 @@
-!SESSION 2026-11-29 20:02:15.880 -----------------------------------------------
+!SESSION 2026-11-30 20:30:46.133 -----------------------------------------------
 eclipse.buildId=Version 1.18.0
 java.version=21.0.3
 java.vendor=Eclipse Adoptium
@@ -6,9 +6,9 @@ BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=tr_TR
 Command-line arguments:  -os win32 -ws win32 -arch x86_64
 
 This is a continuation of log file C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\.metadata\.bak_0.log
-Created Time: 2026-11-29 20:02:31.572
+Created Time: 2026-11-30 20:30:59.254
 
-!ENTRY org.eclipse.ui.navigator 4 2 2026-11-29 20:02:31.572
+!ENTRY org.eclipse.ui.navigator 4 2 2026-11-30 20:30:59.255
 !MESSAGE Problems occurred when invoking code from plug-in: "org.eclipse.ui.navigator".
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.OutputFolderFilter.
@@ -278,7 +278,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:31.573
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:30:59.256
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.OutputFolderFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -516,7 +516,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:31.573
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:30:59.257
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.OutputFolderFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -755,7 +755,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 2 2026-11-29 20:02:31.574
+!ENTRY org.eclipse.ui.navigator 4 2 2026-11-30 20:30:59.259
 !MESSAGE Problems occurred when invoking code from plug-in: "org.eclipse.ui.navigator".
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.NonEssentialEmptyInnerPackageFilter.
@@ -1025,7 +1025,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:31.575
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:30:59.260
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.NonEssentialEmptyInnerPackageFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -1263,7 +1263,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:31.575
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:30:59.260
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.NonEssentialEmptyInnerPackageFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -1502,7 +1502,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 2 2026-11-29 20:02:31.575
+!ENTRY org.eclipse.ui.navigator 4 2 2026-11-30 20:30:59.262
 !MESSAGE Problems occurred when invoking code from plug-in: "org.eclipse.ui.navigator".
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.NonEssentialEmptyLibraryContainerFilter.
@@ -1772,7 +1772,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:31.576
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:30:59.263
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.NonEssentialEmptyLibraryContainerFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -2010,7 +2010,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:31.576
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:30:59.263
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.NonEssentialEmptyLibraryContainerFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -2249,7 +2249,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 2 2026-11-29 20:02:31.593
+!ENTRY org.eclipse.ui.navigator 4 2 2026-11-30 20:30:59.289
 !MESSAGE Problems occurred when invoking code from plug-in: "org.eclipse.ui.navigator".
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorContentProvider.
@@ -2523,7 +2523,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:31.594
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:30:59.289
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorContentProvider.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -2761,7 +2761,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:31.594
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:30:59.290
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorContentProvider.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -3000,7 +3000,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 2 2026-11-29 20:02:31.709
+!ENTRY org.eclipse.ui.navigator 4 2 2026-11-30 20:30:59.480
 !MESSAGE Problems occurred when invoking code from plug-in: "org.eclipse.ui.navigator".
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorLabelProvider.
@@ -3300,7 +3300,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:31.709
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:30:59.481
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorLabelProvider.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -3538,7 +3538,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:31.709
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:30:59.482
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorLabelProvider.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -3777,7 +3777,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 0 2026-11-29 20:02:35.745
+!ENTRY org.eclipse.ui.navigator 4 0 2026-11-30 20:31:04.729
 !MESSAGE Plug-in com.genuitec.eclipse.meexplorer.jdt was unable to load class org.eclipse.jdt.internal.ui.filters.EmptyPackageFilter.
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in com.genuitec.eclipse.meexplorer.jdt was unable to load class org.eclipse.jdt.internal.ui.filters.EmptyPackageFilter.
@@ -4019,7 +4019,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:35.746
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:04.730
 !MESSAGE Plug-in com.genuitec.eclipse.meexplorer.jdt was unable to load class org.eclipse.jdt.internal.ui.filters.EmptyPackageFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -4258,7 +4258,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 0 2026-11-29 20:02:35.746
+!ENTRY org.eclipse.ui.navigator 4 0 2026-11-30 20:31:04.731
 !MESSAGE Plug-in com.genuitec.eclipse.meexplorer.jdt was unable to load class org.eclipse.jdt.internal.ui.filters.EmptyLibraryContainerFilter.
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in com.genuitec.eclipse.meexplorer.jdt was unable to load class org.eclipse.jdt.internal.ui.filters.EmptyLibraryContainerFilter.
@@ -4500,7 +4500,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:35.746
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:04.731
 !MESSAGE Plug-in com.genuitec.eclipse.meexplorer.jdt was unable to load class org.eclipse.jdt.internal.ui.filters.EmptyLibraryContainerFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -4739,7 +4739,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 0 2026-11-29 20:02:35.747
+!ENTRY org.eclipse.ui.navigator 4 0 2026-11-30 20:31:04.733
 !MESSAGE Plug-in com.genuitec.eclipse.meexplorer.jdt was unable to load class org.eclipse.jdt.internal.ui.filters.EmptyInnerPackageFilter.
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in com.genuitec.eclipse.meexplorer.jdt was unable to load class org.eclipse.jdt.internal.ui.filters.EmptyInnerPackageFilter.
@@ -4981,7 +4981,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:35.747
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:04.734
 !MESSAGE Plug-in com.genuitec.eclipse.meexplorer.jdt was unable to load class org.eclipse.jdt.internal.ui.filters.EmptyInnerPackageFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -5220,7 +5220,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 0 2026-11-29 20:02:35.748
+!ENTRY org.eclipse.ui.navigator 4 0 2026-11-30 20:31:04.737
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.PackageDeclarationFilter.
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.PackageDeclarationFilter.
@@ -5490,7 +5490,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:35.749
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:04.737
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.PackageDeclarationFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -5729,7 +5729,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 0 2026-11-29 20:02:35.749
+!ENTRY org.eclipse.ui.navigator 4 0 2026-11-30 20:31:04.739
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.InnerClassFilesFilter.
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.InnerClassFilesFilter.
@@ -5999,7 +5999,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:35.750
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:04.740
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.InnerClassFilesFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -6238,7 +6238,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 0 2026-11-29 20:02:35.750
+!ENTRY org.eclipse.ui.navigator 4 0 2026-11-30 20:31:04.742
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.SyntheticMembersFilter.
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.SyntheticMembersFilter.
@@ -6508,7 +6508,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:35.750
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:04.743
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.SyntheticMembersFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -6747,7 +6747,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 0 2026-11-29 20:02:35.751
+!ENTRY org.eclipse.ui.navigator 4 0 2026-11-30 20:31:04.748
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.ImportDeclarationFilter.
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.ImportDeclarationFilter.
@@ -7017,7 +7017,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:35.751
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:04.750
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.ImportDeclarationFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -7256,7 +7256,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 0 2026-11-29 20:02:35.752
+!ENTRY org.eclipse.ui.navigator 4 0 2026-11-30 20:31:04.752
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.OutputFolderFilter.
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.OutputFolderFilter.
@@ -7526,7 +7526,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:35.752
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:04.753
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.filters.OutputFolderFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -7765,7 +7765,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 0 2026-11-29 20:02:35.752
+!ENTRY org.eclipse.ui.navigator 4 0 2026-11-30 20:31:04.754
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.NonEssentialEmptyInnerPackageFilter.
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.NonEssentialEmptyInnerPackageFilter.
@@ -8035,7 +8035,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:35.753
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:04.754
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.NonEssentialEmptyInnerPackageFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -8274,7 +8274,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 0 2026-11-29 20:02:35.754
+!ENTRY org.eclipse.ui.navigator 4 0 2026-11-30 20:31:04.757
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.NonEssentialEmptyLibraryContainerFilter.
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.NonEssentialEmptyLibraryContainerFilter.
@@ -8544,7 +8544,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:35.754
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:04.758
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.NonEssentialEmptyLibraryContainerFilter.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -8783,7 +8783,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 0 2026-11-29 20:02:35.755
+!ENTRY org.eclipse.ui.navigator 4 0 2026-11-30 20:31:04.762
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorContentProvider.
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorContentProvider.
@@ -9057,7 +9057,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:35.755
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:04.762
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorContentProvider.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -9296,7 +9296,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.ui.navigator 4 0 2026-11-29 20:02:35.756
+!ENTRY org.eclipse.ui.navigator 4 0 2026-11-30 20:31:04.764
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorLabelProvider.
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorLabelProvider.
@@ -9596,7 +9596,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:35.756
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:04.764
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorLabelProvider.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -9835,7 +9835,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.equinox.registry 4 1 2026-11-29 20:02:35.774
+!ENTRY org.eclipse.equinox.registry 4 1 2026-11-30 20:31:04.787
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.BuildpathIndicatorLabelDecorator.
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.BuildpathIndicatorLabelDecorator.
@@ -10093,7 +10093,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:35.774
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:04.788
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.BuildpathIndicatorLabelDecorator.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -10332,14 +10332,14 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
 
-!ENTRY org.eclipse.egit.ui 2 0 2026-11-29 20:02:35.929
+!ENTRY org.eclipse.egit.ui 2 0 2026-11-30 20:31:04.986
 !MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
 user global configuration and to define the default location to store repositories: 'C:\Users\LENOVO'. If this is
 not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
 EGit might behave differently since they see different configuration options.
 This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
 
-!ENTRY org.eclipse.ui.navigator 4 2 2026-11-29 20:02:36.707
+!ENTRY org.eclipse.ui.navigator 4 2 2026-11-30 20:31:06.273
 !MESSAGE Problems occurred when invoking code from plug-in: "org.eclipse.ui.navigator".
 !STACK 1
 org.eclipse.core.runtime.CoreException: Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorViewActionProvider.
@@ -10602,7 +10602,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:36.707
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:06.273
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorViewActionProvider.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).
@@ -10840,7 +10840,7 @@ Caused by: java.lang.IncompatibleClassChangeError: class org.eclipse.jdt.interna
 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
 	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:825)
 	... 199 more
-!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-29 20:02:36.708
+!SUBENTRY 1 org.eclipse.equinox.registry 4 1 2026-11-30 20:31:06.273
 !MESSAGE Plug-in org.eclipse.jdt.ui was unable to load class org.eclipse.jdt.internal.ui.navigator.JavaNavigatorViewActionProvider.
 !STACK 0
 java.lang.ClassNotFoundException: An error occurred while automatically activating bundle org.eclipse.jdt.ui (513).

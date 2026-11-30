@@ -1,0 +1,28 @@
+#include "GPIO.h"
+
+void GPIO_Init(GPIO_TypeDef_t *GPIOx, GPIO_InitTypeDef_t *GPIO_ConfigStruct)
+{
+	uint32_t position;
+	uint32_t fakeValue = 0;
+	uint32_t lastValue = 0;
+	for(position = 0; position < GPIO_PIN_ALL; position++)
+	{
+		fakeValue = (0x1 << position);
+		lastValue = (uint32_t)(GPIO_ConfigStruct->pinNumber)&fakeValue;
+
+		if(fakeValue == lastValue)
+		{
+			//MODER Configuration
+			uint32_t tempValue = GPIOx->MODER;
+			tempValue &= ~(0x3U << (position*2));
+			tempValue |= (GPIO_ConfigStruct->Mode << (position*2));
+			GPIOx->MODER = tempValue;
+
+
+
+
+
+
+		}
+	}
+}
