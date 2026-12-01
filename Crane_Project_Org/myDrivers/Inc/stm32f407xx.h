@@ -121,14 +121,45 @@ typedef struct
 }GPIO_TypeDef_t;
 
 
+//TIM_TypeDef_t defination and configuration
+typedef struct
+{
+	__IO uint32_t CR1;						/* TIMx control register 1  		 	 Address offset : 0x00	 */
+	__IO uint32_t CR2;						/* TIMx control register 2  		 	 Address offset : 0x04	 */
+	__IO uint32_t SMCR;						/* TIMx slave mode control register  	 Address offset : 0x08	 */
+	__IO uint32_t DIER;						/* TIMx DMA/Interrupt enable register    Address offset : 0x0C	 */
+	__IO uint32_t SR;						/* TIMx status register  				 Address offset : 0x10	 */
+	__IO uint32_t EGR;						/* TIMx event generation register  		 Address offset : 0x14	 */
+	__IO uint32_t CCMR1;					/* TIMx capture/compare mode register 1  Address offset : 0x18	 */
+	__IO uint32_t CCMR2;					/* TIMx capture/compare mode register 2  Address offset : 0x1C	 */
+	__IO uint32_t CCER;						/* TIMx capture/compare enable register  Address offset : 0x20	 */
+	__IO uint32_t CNT;						/* TIMx counter 						 Address offset : 0x24	 */
+	__IO uint32_t PSC;						/* TIMx prescaler		 	 			 Address offset : 0x28	 */
+	__IO uint32_t ARR;						/* TIMx auto-reload register  			 Address offset : 0x2C	 */
+	__IO uint32_t RESERVED1;				/* TIM RESERVED REGISTER                 Address offset : 0x30   */
+	__IO uint32_t CCR1;						/* TIMx capture/compare register 1  	 Address offset : 0x34	 */
+	__IO uint32_t CCR2;						/* TIMx capture/compare register 2  	 Address offset : 0x38	 */
+	__IO uint32_t CCR3;						/* TIMx capture/compare register 3 		 Address offset : 0x3C 	 */
+	__IO uint32_t CCR4;						/* TIMx capture/compare register 4  	 Address offset : 0x40	 */
+	__IO uint32_t RESERVED2;				/* TIM RESERVED REGISTER                 Address offset : 0x44   */
+	__IO uint32_t DCR;						/* TIMx DMA control register	 	  	 Address offset : 0x48	 */
+	__IO uint32_t DMAR;						/* TIMx DMA address for full transfer  	 Address offset : 0x4C	 */
+	__IO uint32_t OR;						/* TIMx option register  	 			 Address offset : 0x50	 */
+}TIM_TypeDef_t;
+
+
 /*
  * Macro Defines
  */
 //RCC Macro Define
 #define RCC							((RCC_TypeDef_t *)(RCC_BASE_ADDR)	)
-//GPIOx Macro Define
+//GPIOA-GPIOD Macro Define
 #define GPIOA						((GPIO_TypeDef_t *)(GPIOA_BASE_ADDR))
 #define GPIOD						((GPIO_TypeDef_t *)(GPIOD_BASE_ADDR))
+//TIM3 - TIM6 Macro Define
+#define TIM3						((TIM_TypeDef_t *)(TIM3_BASE_ADDR)  )
+#define TIM6						((TIM_TypeDef_t *)(TIM6_BASE_ADDR)  )
+
 
 /*
  * RCC _Pos, _Msk and Macros
@@ -156,8 +187,35 @@ typedef struct
 #define RCC_APB2ENR_ADC1EN_MSK			(0x1U << RCC_APB2ENR_ADC1EN_POS)	/* RCC APB2ENR register ADC1EN Bit Mask	     */
 #define RCC_APB2ENR_ADC1EN				(RCC_APB2ENR_ADC1EN_MSK)			/* RCC APB2ENR register ADC1EN Bit Macro     */
 
+/*
+ * TIM _Pos, _Msk and Macros
+ */
+//CR1 Register	(CEN: Counter enable --- ARPE: Auto-reload preload enable)
+#define TIM_CR1_CEN_POS					(0U)								/* TIM CR1 register CEN Bit Position 		 */
+#define TIM_CR1_CEN_MSK					(0x1U << TIM_CR1_CEN_POS)			/* TIM CR1 register CEN Bit Mask	 		 */
+#define TIM_CR1_CEN						(TIM_CR1_CEN_MSK)					/* TIM CR1 register CEN Bit Macro	 		 */
+
+#define TIM_CR1_ARPE_POS				(7U)								/* TIM CR1 register ARPE Bit Position 		 */
+#define TIM_CR1_ARPE_MSK				(0x1U << TIM_CR1_ARPE_POS)			/* TIM CR1 register ARPE Bit Mask 			 */
+#define TIM_CR1_ARPE					(TIM_CR1_ARPE_MSK)					/* TIM CR1 register ARPE Bit Maxro	 		 */
+
+//EGR Register	(UG: Update generation)
+#define TIM_EGR_UG_POS					(0U)								/* TIM EGR register UG Bit Position 		 */
+#define TIM_EGR_UG_MSK					(0x1U << TIM_EGR_UG_POS)			/* TIM EGR register UG Bit Mask 			 */
+#define TIM_EGR_UG						(TIM_EGR_UG_MSK)					/* TIM EGR register UG Bit Macro	 		 */
+
+//CCER Register	(CC1E: Capture/Compare 1 output enable ---  CC2E: Capture/Compare 2 output enable)
+#define TIM_CCER_CC1E_POS				(0U)								/* TIM CCER register CC1E Bit Position 		 */
+#define TIM_CCER_CC1E_MSK				(0x1U << TIM_CCER_CC1E_POS)			/* TIM CCER register CC1E Bit Mask	 		 */
+#define TIM_CCER_CC1E					(TIM_CCER_CC1E_MSK)					/* TIM CCER register CC1E Bit Macro	 		 */
+
+#define TIM_CCER_CC2E_POS				(4U)								/* TIM CCER register CC2E Bit Position 		 */
+#define TIM_CCER_CC2E_MSK				(0x1U << TIM_CCER_CC2E_POS)			/* TIM CCER register CC2E Bit Mask	 		 */
+#define TIM_CCER_CC2E					(TIM_CCER_CC2E_MSK)					/* TIM CCER register CC2E Bit Macro 		 */
+
 
 #include "RCC.h"
 #include "GPIO.h"
+#include "TIM.h"
 
 #endif /* INC_STM32F407XX_H_*/

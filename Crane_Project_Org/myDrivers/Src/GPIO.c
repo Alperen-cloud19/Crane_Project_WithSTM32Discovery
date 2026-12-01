@@ -19,7 +19,7 @@ void GPIO_Init(GPIO_TypeDef_t *GPIOx, GPIO_InitTypeDef_t *GPIO_ConfigStruct)
 			GPIOx->MODER = tempValue;
 
 			//OTYPRER - OSPEEDR Configuration
-			if(GPIO_ConfigStruct->Mode == GPIO_OUTPUT_MODE | GPIO_ConfigStruct->Mode == GPIO_AF_MODE)
+			if(GPIO_ConfigStruct->Mode == GPIO_OUTPUT_MODE || GPIO_ConfigStruct->Mode == GPIO_AF_MODE)
 			{
 				//OTYPER Configuration
 				tempValue = GPIOx->OTYPER;
@@ -60,7 +60,7 @@ void GPIO_WritePin(GPIO_TypeDef_t *GPIOx, uint16_t pinNumber, GPIO_Pin_State_t p
 	}
 	else
 	{
-		GPIOx->BSRR = (pinNumber << 16U);
+		GPIOx->BSRR = ((uint32_t)pinNumber << 16U);
 	}
 }
 
