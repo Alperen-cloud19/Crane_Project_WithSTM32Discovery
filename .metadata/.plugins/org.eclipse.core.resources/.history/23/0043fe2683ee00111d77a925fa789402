@@ -1,0 +1,23 @@
+#ifndef INC_TIM_H_
+#define INC_TIM_H_
+#include "stm32f407xx.h"
+
+/*
+ * @def_group TIM_Channels
+ */
+#define TIM_CHANNEL_1			(1U)
+#define TIM_CHANNEL_2			(2U)
+
+/*
+ * @def_group TIM_PWM_Modes
+ */
+#define TIM_OCMODE_PWM1			(0x6U)	//binary--> 110
+
+/*
+ * @def_group Auto_Reload_Preload_Modes
+ */
+#define TIM_ARPE_DISABLE		(0U)
+#define TIM_ARPE_ENABLE			(1U)
+
+
+#endif	/* INC_TIM_H_ */
