@@ -1,0 +1,14 @@
+#include "TIM.h"
+
+void TIM_BaseInit(TIM_HandleTypeDef_t *TIM_Handle)
+{
+	TIM_Handle->Instance->PSC |= 15;
+	TIM_Handle->Instance->ARR |= 19999;
+
+	if(TIM_ARPE_ENABLE)
+	{
+		TIM_Handle->Instance->CR1 |= (0x1U << TIM_CR1_ARPE);
+	}
+
+	TIM_Handle->Instance->EGR |= (0x1U << TIM_EGR_UG);
+}
