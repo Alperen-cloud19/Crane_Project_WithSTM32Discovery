@@ -105,7 +105,6 @@ typedef struct
 }RCC_TypeDef_t;
 
 //GPIO_TypeDef_t defination and configuration
-
 typedef struct
 {
 	__IO uint32_t MODER;					/* GPIO port mode register  	         	  Address offset : 0x00 	   */
@@ -119,7 +118,6 @@ typedef struct
 	__IO uint32_t AFR[2];					/* GPIO alternate function low-high registers Address offset : 0x20 - 0x24 */
 
 }GPIO_TypeDef_t;
-
 
 //TIM_TypeDef_t defination and configuration
 typedef struct
@@ -147,19 +145,47 @@ typedef struct
 	__IO uint32_t OR;						/* TIMx option register  	 			 Address offset : 0x50	 */
 }TIM_TypeDef_t;
 
+//ADC_TypeDef_t defination and configuration
+typedef struct
+{
+	__IO uint32_t SR;						/* ADC status register             				Address offset : 0x00 	   */
+	__IO uint32_t CR1;						/* ADC control register 1     	   				Address offset : 0x04 	   */
+	__IO uint32_t CR2;						/* ADC control register 2     	   				Address offset : 0x08 	   */
+	__IO uint32_t SMPR1;					/* ADC sample time register 1      				Address offset : 0x0C 	   */
+	__IO uint32_t SMPR2;					/* ADC sample time register 2      				Address offset : 0x10 	   */
+	__IO uint32_t JOFR[4];					/* ADC injected channel data offset register x  Address offset : 0x14-0x20 */
+	__IO uint32_t HTR;						/* ADC watchdog higher threshold register     	Address offset : 0x24 	   */
+	__IO uint32_t LTR;						/* ADC watchdog lower threshold register     	Address offset : 0x28 	   */
+	__IO uint32_t SQR1;						/* ADC regular sequence register 1		  	    Address offset : 0x2C      */
+	__IO uint32_t SQR2;						/* ADC regular sequence register 2     			Address offset : 0x30      */
+	__IO uint32_t SQR3;						/* ADC regular sequence register 3     			Address offset : 0x34 	   */
+	__IO uint32_t JSQR;						/* ADC injected sequence register    		  	Address offset : 0x38 	   */
+	__IO uint32_t JDR[4];					/* ADC injected data register x=1-4     		Address offset : 0x3C-0x48 */
+	__IO uint32_t DR;						/* ADC regular data register    			 	Address offset : 0x4C 	   */
+}ADC_TypeDef_t;
+
+//ADC_Common_TypeDef_t defination and configuration
+typedef struct
+{
+	__IO uint32_t CSR;						/* ADC Common status register									Address offset : 0x00 */
+	__IO uint32_t CCR;						/* ADC common control register									Address offset : 0x04 */
+	__IO uint32_t CDR;						/* ADC common regular data register for dual and triple modes	Address offset : 0x08 */
+}ADC_Common_TypeDef_t;
 
 /*
  * Macro Defines
  */
 //RCC Macro Define
-#define RCC							((RCC_TypeDef_t *)(RCC_BASE_ADDR)	)
+#define RCC							((RCC_TypeDef_t *)(RCC_BASE_ADDR)			   )
 //GPIOA-GPIOD Macro Define
-#define GPIOA						((GPIO_TypeDef_t *)(GPIOA_BASE_ADDR))
-#define GPIOD						((GPIO_TypeDef_t *)(GPIOD_BASE_ADDR))
+#define GPIOA						((GPIO_TypeDef_t *)(GPIOA_BASE_ADDR) 		   )
+#define GPIOD						((GPIO_TypeDef_t *)(GPIOD_BASE_ADDR)	 	   )
 //TIM3 - TIM6 Macro Define
-#define TIM3						((TIM_TypeDef_t *)(TIM3_BASE_ADDR)  )
-#define TIM6						((TIM_TypeDef_t *)(TIM6_BASE_ADDR)  )
-
+#define TIM3						((TIM_TypeDef_t *)(TIM3_BASE_ADDR)  		   )
+#define TIM6						((TIM_TypeDef_t *)(TIM6_BASE_ADDR)  		   )
+//ADC1 - ADC_COMMON
+#define ADC1						((ADC_TypeDef_t *)(ADC1_BASE_ADDR)			   )
+#define ADC_COMMON					((ADC_Common_TypeDef_t *)(ADC_COMMON_BASE_ADDR))
 
 /*
  * RCC _Pos, _Msk and Macros
@@ -205,17 +231,86 @@ typedef struct
 #define TIM_EGR_UG						(TIM_EGR_UG_MSK)					/* TIM EGR register UG Bit Macro	 		 */
 
 //CCER Register	(CC1E: Capture/Compare 1 output enable ---  CC2E: Capture/Compare 2 output enable)
+//CCER Register (CC1P: Capture/Compare 1 output Polarity ---  CC2P: Capture/Compare 2 output Polarity)
 #define TIM_CCER_CC1E_POS				(0U)								/* TIM CCER register CC1E Bit Position 		 */
 #define TIM_CCER_CC1E_MSK				(0x1U << TIM_CCER_CC1E_POS)			/* TIM CCER register CC1E Bit Mask	 		 */
 #define TIM_CCER_CC1E					(TIM_CCER_CC1E_MSK)					/* TIM CCER register CC1E Bit Macro	 		 */
+
+#define TIM_CCER_CC1P_POS				(1U)								/* TIM CCER register CC1P Bit Position 		 */
+#define TIM_CCER_CC1P_MSK				(0x1U << TIM_CCER_CC1P_POS)			/* TIM CCER register CC1P Bit Position 		 */
+#define TIM_CCER_CC1P					(TIM_CCER_CC1P_MSK)					/* TIM CCER register CC1P Bit Position 		 */
 
 #define TIM_CCER_CC2E_POS				(4U)								/* TIM CCER register CC2E Bit Position 		 */
 #define TIM_CCER_CC2E_MSK				(0x1U << TIM_CCER_CC2E_POS)			/* TIM CCER register CC2E Bit Mask	 		 */
 #define TIM_CCER_CC2E					(TIM_CCER_CC2E_MSK)					/* TIM CCER register CC2E Bit Macro 		 */
 
+#define TIM_CCER_CC2P_POS				(5U)								/* TIM CCER register CC2P Bit Position 		 */
+#define TIM_CCER_CC2P_MSK				(0x1U << TIM_CCER_CC2P_POS)			/* TIM CCER register CC2P Bit Mask 			 */
+#define TIM_CCER_CC2P					(TIM_CCER_CC2P_MSK)					/* TIM CCER register CC2P Bit Macro 		 */
+
+//CCMR1 Registers(CC1S: Capture/Compare 1 selection --- CC2S: Capture/Compare 2 selection)
+//CCMR1 Registers(OC1M: Output compare 1 mode  ---  OC2M: Output compare 2 mode)
+//CCMR1 Registers(OC1PE: Output compare 1 preload enable  ---  OC2PE: Output compare 2 preload enable)
+#define TIM_CCMR1_CC1S_POS				(0U)								/* TIM CCMR1 register CC1S Bit Position 	 */
+#define TIM_CCMR1_CC1S_MSK				(0x3U << TIM_CCMR1_CC1S_POS)		/* TIM CCMR1 register CC1S Bit Mask		 	 */
+#define TIM_CCMR1_CC1S					(TIM_CCMR1_CC1S_MSK)				/* TIM CCMR1 register CC1S Bit Macro	 	 */
+
+#define TIM_CCMR1_OC1M_POS				(4U)								/* TIM CCMR1 register OC1M Bit Position 	 */
+#define TIM_CCMR1_OC1M_MSK				(0x7U << TIM_CCMR1_OC1M_POS)		/* TIM CCMR1 register OC1M Bit Mask		 	 */
+#define TIM_CCMR1_OC1M					(TIM_CCMR1_OC1M_MSK)				/* TIM CCMR1 register OC1M Bit Macro	 	 */
+
+#define TIM_CCMR1_OC1PE_POS				(3U)								/* TIM CCMR1 register OC1PE Bit Position 	 */
+#define TIM_CCMR1_OC1PE_MSK				(0x1U << TIM_CCMR1_OC1PE_POS)		/* TIM CCMR1 register OC1PE Bit Mask 		 */
+#define TIM_CCMR1_OC1PE					(TIM_CCMR1_OC1PE_MSK)				/* TIM CCMR1 register OC1PE Bit Macro 		 */
+
+#define TIM_CCMR1_CC2S_POS				(8U)								/* TIM CCMR1 register CC2S Bit Position 	 */
+#define TIM_CCMR1_CC2S_MSK				(0x3U << TIM_CCMR1_CC2S_POS)		/* TIM CCMR1 register CC2S Bit Mask		 	 */
+#define TIM_CCMR1_CC2S					(TIM_CCMR1_CC2S_MSK)				/* TIM CCMR1 register CC2S Bit Macro	 	 */
+
+#define TIM_CCMR1_OC2M_POS				(12U)								/* TIM CCMR1 register OC2M Bit Position 	 */
+#define TIM_CCMR1_OC2M_MSK				(0x7U << TIM_CCMR1_OC2M_POS)		/* TIM CCMR1 register OC2M Bit Mask		 	 */
+#define TIM_CCMR1_OC2M					(TIM_CCMR1_OC2M_MSK)				/* TIM CCMR1 register OC2M Bit Macro	 	 */
+
+#define TIM_CCMR1_OC2PE_POS				(11U)								/* TIM CCMR1 register OC2PE Bit Position 	 */
+#define TIM_CCMR1_OC2PE_MSK				(0x1U << TIM_CCMR1_OC2PE_POS)		/* TIM CCMR1 register OC2PE Bit Mask 		 */
+#define TIM_CCMR1_OC2PE					(TIM_CCMR1_OC2PE_MSK)				/* TIM CCMR1 register OC2PE Bit Macro 		 */
+
+/*
+ * ADC _Pos, _Msk and Macros
+ */
+#define ADC_SR_EOC_POS					(1U)								/* ADC SR register EOC Bit Position			 	*/
+#define ADC_SR_EOC_MSK					(0x1U << ADC_SR_EOC_POS)			/* ADC SR register EOC Bit Mask				 	*/
+#define ADC_SR_EOC						(ADC_SR_EOC_MSK)					/* ADC SR register EOC Bit Macro 			 	*/
+
+#define ADC_CR1_RES_POS					(24U)								/* ADC CR1 register RES Bit Position 		 	*/
+#define ADC_CR1_RES_MSK					(0x3U << ADC_CR1_RES_POS)			/* ADC CR1 register RES Bit Mask 	 		 	*/
+#define ADC_CR1_RES						(ADC_CR1_RES_MSK)					/* ADC CR1 register RES Bit Macro 	 		 	*/
+
+#define ADC_CR2_ADON_POS				(0U)								/* ADC CR2 register ADON Bit Position 	 	 	*/
+#define ADC_CR2_ADON_MSK				(0x1U << ADC_CR2_ADON_POS)			/* ADC CR2 register ADON Bit Mask 	 	 	 	*/
+#define ADC_CR2_ADON					(ADC_CR2_ADON_MSK)					/* ADC CR2 register ADON Bit Macro	 	 		*/
+
+#define ADC_CR2_CONT_POS				(1U)								/* ADC CR2 register CONT Bit Position 	 	 	*/
+#define ADC_CR2_CONT_MSK				(0x1U << ADC_CR2_CONT_POS)			/* ADC CR2 register CONT Bit Mask	 	 	 	*/
+#define ADC_CR2_CONT					(ADC_CR2_CONT_MSK)					/* ADC CR2 register CONT Bit Macro	 	 	 	*/
+
+#define ADC_CR2_ALIGN_POS				(11U)								/* ADC CR2 register ALIGN Bit Position 	 	 	*/
+#define ADC_CR2_ALIGN_MSK				(0x1U << ADC_CR2_ALIGN_POS)			/* ADC CR2 register ALIGN Bit Mask	 	 	 	*/
+#define ADC_CR2_ALIGN					(ADC_CR2_ALIGN_MSK)					/* ADC CR2 register ALIGN Bit Macro 	 	 	*/
+
+#define ADC_CR2_SWSTART_POS				(30U)								/* ADC CR2 register SWSTART Bit Position 	 	*/
+#define ADC_CR2_SWSTART_MSK				(0x1U << ADC_CR2_SWSTART_POS)		/* ADC CR2 register SWSTART Bit Mask	 	 	*/
+#define ADC_CR2_SWSTART					(ADC_CR2_SWSTART_MSK)				/* ADC CR2 register SWSTART Bit Macro		 	*/
+
+#define ADC_COMMON_CCR_ADCPRE_POS		(16U)								 /* ADC_COMMON CCR register ADCPRE Bit Position */
+#define ADC_COMMON_CCR_ADCPRE_MSK		(0x3U << ADC_COMMON_CCR_ADCPRE_POS)	 /* ADC_COMMON CCR register ADCPRE Bit Mask 	*/
+#define ADC_COMMON_CCR_ADCPRE			(ADC_COMMON_CCR_ADCPRE_MSK)			 /* ADC_COMMON CCR register ADCPRE Bit Macro    */
+
+
 
 #include "RCC.h"
 #include "GPIO.h"
 #include "TIM.h"
+#include "ADC.h"
 
 #endif /* INC_STM32F407XX_H_*/

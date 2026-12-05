@@ -1,0 +1,4 @@
+../myDrivers/Src/TIM.c:3:6:TIM_BaseInit	2
+../myDrivers/Src/TIM.c:20:6:TIM_PWM_ChannelConfig	3
+../myDrivers/Src/TIM.c:72:6:TIM_SetCompare	3
+../myDrivers/Src/TIM.c:87:6:TIM_PeriphCmd	2
