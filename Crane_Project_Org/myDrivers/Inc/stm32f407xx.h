@@ -230,6 +230,11 @@ typedef struct
 #define TIM_EGR_UG_MSK					(0x1U << TIM_EGR_UG_POS)			/* TIM EGR register UG Bit Mask 			 */
 #define TIM_EGR_UG						(TIM_EGR_UG_MSK)					/* TIM EGR register UG Bit Macro	 		 */
 
+//SR Register (UIF: Update interrupt flag)
+#define TIM_SR_UIF_POS					(0U)								/* TIM SR register UIF Bit Position 		 */
+#define TIM_SR_UIF_MSK					(0x1U << TIM_SR_UIF_POS)			/* TIM SR register UIF Bit Mask		 		 */
+#define TIM_SR_UIF						(TIM_SR_UIF_MSK)					/* TIM SR register UIF Bit Macro 	 		 */
+
 //CCER Register	(CC1E: Capture/Compare 1 output enable ---  CC2E: Capture/Compare 2 output enable)
 //CCER Register (CC1P: Capture/Compare 1 output Polarity ---  CC2P: Capture/Compare 2 output Polarity)
 #define TIM_CCER_CC1E_POS				(0U)								/* TIM CCER register CC1E Bit Position 		 */
@@ -275,6 +280,8 @@ typedef struct
 #define TIM_CCMR1_OC2PE_MSK				(0x1U << TIM_CCMR1_OC2PE_POS)		/* TIM CCMR1 register OC2PE Bit Mask 		 */
 #define TIM_CCMR1_OC2PE					(TIM_CCMR1_OC2PE_MSK)				/* TIM CCMR1 register OC2PE Bit Macro 		 */
 
+
+
 /*
  * ADC _Pos, _Msk and Macros
  */
@@ -302,10 +309,17 @@ typedef struct
 #define ADC_CR2_SWSTART_MSK				(0x1U << ADC_CR2_SWSTART_POS)		/* ADC CR2 register SWSTART Bit Mask	 	 	*/
 #define ADC_CR2_SWSTART					(ADC_CR2_SWSTART_MSK)				/* ADC CR2 register SWSTART Bit Macro		 	*/
 
+#define ADC_SQR1_L3_POS					(20U)								/* ADC SQR1 register L3 Bit Position 		 	*/
+#define ADC_SQR1_L3_MSK					(0xFU << ADC_SQR1_L3_POS)			/* ADC SQR1 register L3 Bit Mask		 	 	*/
+#define ADC_SQR1_L3						(ADC_SQR1_L3_MSK)					/* ADC SQR1 register L3 Bit Macro 		 		*/
+
+#define ADC_SQR3_SQ1_POS				(0U)								/* ADC SQR3 register SQ1 Bit Position 		 	*/
+#define ADC_SQR3_SQ1_MSK				(0x1FU << ADC_SQR3_SQ1_POS)			/* ADC SQR3 register SQ1 Bit Mask		 	 	*/
+#define ADC_SQR3_SQ1					(ADC_SQR3_SQ1_MSK)					/* ADC SQR3 register SQ1 Bit Macro 		 		*/
+
 #define ADC_COMMON_CCR_ADCPRE_POS		(16U)								 /* ADC_COMMON CCR register ADCPRE Bit Position */
 #define ADC_COMMON_CCR_ADCPRE_MSK		(0x3U << ADC_COMMON_CCR_ADCPRE_POS)	 /* ADC_COMMON CCR register ADCPRE Bit Mask 	*/
 #define ADC_COMMON_CCR_ADCPRE			(ADC_COMMON_CCR_ADCPRE_MSK)			 /* ADC_COMMON CCR register ADCPRE Bit Macro    */
-
 
 
 #include "RCC.h"

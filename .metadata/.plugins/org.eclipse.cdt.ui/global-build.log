@@ -899,3 +899,294 @@ Finished building: default.size.stdout
  
 Finished building: Crane_Project_Org.list
  
+16:58:45 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../myDrivers/Src/ADC.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/ADC.d" -MT"myDrivers/Src/ADC.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/ADC.o"
+arm-none-eabi-gcc "../myDrivers/Src/GPIO.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/GPIO.d" -MT"myDrivers/Src/GPIO.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/GPIO.o"
+arm-none-eabi-gcc "../myDrivers/Src/RCC.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/RCC.d" -MT"myDrivers/Src/RCC.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/RCC.o"
+arm-none-eabi-gcc "../myDrivers/Src/TIM.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/TIM.d" -MT"myDrivers/Src/TIM.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/TIM.o"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'ADC_TestConfig':
+../Src/main.c:94:19: error: invalid type argument of '->' (have 'ADC_HandleTypeDef_t')
+   94 |         ADC_Handle->Instance = ADC1;
+      |                   ^~
+../Src/main.c:96:19: error: invalid type argument of '->' (have 'ADC_HandleTypeDef_t')
+   96 |         ADC_Handle->Init.Resolution = ADC_RES_12BIT;
+      |                   ^~
+../Src/main.c:97:19: error: invalid type argument of '->' (have 'ADC_HandleTypeDef_t')
+   97 |         ADC_Handle->Init.DataAlign = ADC_ALIGN_RIGHT;
+      |                   ^~
+../Src/main.c:98:19: error: invalid type argument of '->' (have 'ADC_HandleTypeDef_t')
+   98 |         ADC_Handle->Init.Prescaler = ADC_ADCPRE_DIV2;
+      |                   ^~
+../Src/main.c:99:19: error: invalid type argument of '->' (have 'ADC_HandleTypeDef_t')
+   99 |         ADC_Handle->Init.SampleTime = ADC_SMP_144CYCLES;
+      |                   ^~
+../Src/main.c: At top level:
+../Src/main.c:84:13: warning: 'ADC_TestConfig' defined but not used [-Wunused-function]
+   84 | static void ADC_TestConfig()
+      |             ^~~~~~~~~~~~~~
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+16:59:09 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c:84:13: warning: 'ADC_TestConfig' defined but not used [-Wunused-function]
+   84 | static void ADC_TestConfig()
+      |             ^~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "Crane_Project_Org.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\Crane_Project_Org\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Crane_Project_Org.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Crane_Project_Org.elf
+ 
+arm-none-eabi-size  Crane_Project_Org.elf 
+arm-none-eabi-objdump -h -S Crane_Project_Org.elf  > "Crane_Project_Org.list"
+   text	   data	    bss	    dec	    hex	filename
+   2168	      0	   1592	   3760	    eb0	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+Finished building: Crane_Project_Org.list
+ 
+17:00:57 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Crane_Project_Org.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\Crane_Project_Org\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Crane_Project_Org.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Crane_Project_Org.elf
+ 
+arm-none-eabi-size  Crane_Project_Org.elf 
+arm-none-eabi-objdump -h -S Crane_Project_Org.elf  > "Crane_Project_Org.list"
+   text	   data	    bss	    dec	    hex	filename
+   2632	      0	   1616	   4248	   1098	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+Finished building: Crane_Project_Org.list
+ 
+17:05:14 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-size  Crane_Project_Org.elf 
+   text	   data	    bss	    dec	    hex	filename
+   2632	      0	   1616	   4248	   1098	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+17:08:04 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-size  Crane_Project_Org.elf 
+   text	   data	    bss	    dec	    hex	filename
+   2632	      0	   1616	   4248	   1098	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+17:24:44 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-size  Crane_Project_Org.elf 
+   text	   data	    bss	    dec	    hex	filename
+   2632	      0	   1616	   4248	   1098	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+17:29:07 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-size  Crane_Project_Org.elf 
+   text	   data	    bss	    dec	    hex	filename
+   2632	      0	   1616	   4248	   1098	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+17:31:23 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-size  Crane_Project_Org.elf 
+   text	   data	    bss	    dec	    hex	filename
+   2632	      0	   1616	   4248	   1098	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+17:33:55 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-size  Crane_Project_Org.elf 
+   text	   data	    bss	    dec	    hex	filename
+   2632	      0	   1616	   4248	   1098	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+17:51:43 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Crane_Project_Org.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\Crane_Project_Org\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Crane_Project_Org.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Crane_Project_Org.elf
+ 
+arm-none-eabi-size  Crane_Project_Org.elf 
+arm-none-eabi-objdump -h -S Crane_Project_Org.elf  > "Crane_Project_Org.list"
+   text	   data	    bss	    dec	    hex	filename
+   2632	      0	   1616	   4248	   1098	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+Finished building: Crane_Project_Org.list
+ 
+17:52:28 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Crane_Project_Org.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\Crane_Project_Org\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Crane_Project_Org.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Crane_Project_Org.elf
+ 
+arm-none-eabi-size  Crane_Project_Org.elf 
+arm-none-eabi-objdump -h -S Crane_Project_Org.elf  > "Crane_Project_Org.list"
+   text	   data	    bss	    dec	    hex	filename
+   2632	      0	   1616	   4248	   1098	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+Finished building: Crane_Project_Org.list
+ 
+18:21:35 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../myDrivers/Src/ADC.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/ADC.d" -MT"myDrivers/Src/ADC.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/ADC.o"
+arm-none-eabi-gcc "../myDrivers/Src/GPIO.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/GPIO.d" -MT"myDrivers/Src/GPIO.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/GPIO.o"
+arm-none-eabi-gcc "../myDrivers/Src/RCC.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/RCC.d" -MT"myDrivers/Src/RCC.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/RCC.o"
+arm-none-eabi-gcc "../myDrivers/Src/TIM.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"myDrivers/Src/TIM.d" -MT"myDrivers/Src/TIM.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "myDrivers/Src/TIM.o"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'TIM6_TestConfig':
+../Src/main.c:127:20: error: invalid type argument of '->' (have 'TIM_HandleTypeDef_t')
+  127 |         TIM6_Handle->Instance = TIM6;
+      |                    ^~
+../Src/main.c:129:20: error: invalid type argument of '->' (have 'TIM_HandleTypeDef_t')
+  129 |         TIM6_Handle->Init.Prescaler = 15999;
+      |                    ^~
+../Src/main.c:130:20: error: invalid type argument of '->' (have 'TIM_HandleTypeDef_t')
+  130 |         TIM6_Handle->Init.Period = 19;
+      |                    ^~
+../Src/main.c:131:20: error: invalid type argument of '->' (have 'TIM_HandleTypeDef_t')
+  131 |         TIM6_Handle->Init.AutoReloadPreload = TIM_ARPE_ENABLE;
+      |                    ^~
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+18:21:38 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'TIM6_TestConfig':
+../Src/main.c:127:20: error: invalid type argument of '->' (have 'TIM_HandleTypeDef_t')
+  127 |         TIM6_Handle->Instance = TIM6;
+      |                    ^~
+../Src/main.c:129:20: error: invalid type argument of '->' (have 'TIM_HandleTypeDef_t')
+  129 |         TIM6_Handle->Init.Prescaler = 15999;
+      |                    ^~
+../Src/main.c:130:20: error: invalid type argument of '->' (have 'TIM_HandleTypeDef_t')
+  130 |         TIM6_Handle->Init.Period = 19;
+      |                    ^~
+../Src/main.c:131:20: error: invalid type argument of '->' (have 'TIM_HandleTypeDef_t')
+  131 |         TIM6_Handle->Init.AutoReloadPreload = TIM_ARPE_ENABLE;
+      |                    ^~
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+18:22:02 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Crane_Project_Org.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\Crane_Project_Org\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Crane_Project_Org.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Crane_Project_Org.elf
+ 
+arm-none-eabi-size  Crane_Project_Org.elf 
+arm-none-eabi-objdump -h -S Crane_Project_Org.elf  > "Crane_Project_Org.list"
+   text	   data	    bss	    dec	    hex	filename
+   2752	      0	   1632	   4384	   1120	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+Finished building: Crane_Project_Org.list
+ 
+18:22:05 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-size  Crane_Project_Org.elf 
+   text	   data	    bss	    dec	    hex	filename
+   2752	      0	   1632	   4384	   1120	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+18:23:18 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Crane_Project_Org.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\Crane_Project_Org\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Crane_Project_Org.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Crane_Project_Org.elf
+ 
+arm-none-eabi-size  Crane_Project_Org.elf 
+arm-none-eabi-objdump -h -S Crane_Project_Org.elf  > "Crane_Project_Org.list"
+   text	   data	    bss	    dec	    hex	filename
+   2756	      0	   1632	   4388	   1124	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+Finished building: Crane_Project_Org.list
+ 
+18:24:25 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Crane_Project_Org.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\Crane_Project_Org\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Crane_Project_Org.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Crane_Project_Org.elf
+ 
+arm-none-eabi-size  Crane_Project_Org.elf 
+arm-none-eabi-objdump -h -S Crane_Project_Org.elf  > "Crane_Project_Org.list"
+   text	   data	    bss	    dec	    hex	filename
+   2756	      0	   1632	   4388	   1124	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+Finished building: Crane_Project_Org.list
+ 
+18:24:58 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Crane_Project_Org.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\Crane_Project_Org\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Crane_Project_Org.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Crane_Project_Org.elf
+ 
+arm-none-eabi-size  Crane_Project_Org.elf 
+arm-none-eabi-objdump -h -S Crane_Project_Org.elf  > "Crane_Project_Org.list"
+   text	   data	    bss	    dec	    hex	filename
+   2760	      0	   1632	   4392	   1128	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+Finished building: Crane_Project_Org.list
+ 
+18:29:30 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Crane_Project_Org.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\Crane_Project_Org\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Crane_Project_Org.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Crane_Project_Org.elf
+ 
+arm-none-eabi-size  Crane_Project_Org.elf 
+arm-none-eabi-objdump -h -S Crane_Project_Org.elf  > "Crane_Project_Org.list"
+   text	   data	    bss	    dec	    hex	filename
+   2760	      0	   1632	   4392	   1128	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+Finished building: Crane_Project_Org.list
+ 
+18:30:37 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Crane_Project_Org.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\Crane_Project_Org\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Crane_Project_Org.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Crane_Project_Org.elf
+ 
+arm-none-eabi-size  Crane_Project_Org.elf 
+arm-none-eabi-objdump -h -S Crane_Project_Org.elf  > "Crane_Project_Org.list"
+   text	   data	    bss	    dec	    hex	filename
+   2772	      0	   1632	   4404	   1134	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+Finished building: Crane_Project_Org.list
+ 
+18:31:03 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Crane_Project_Org.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\Crane_Project_Org\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Crane_Project_Org.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Crane_Project_Org.elf
+ 
+arm-none-eabi-size  Crane_Project_Org.elf 
+arm-none-eabi-objdump -h -S Crane_Project_Org.elf  > "Crane_Project_Org.list"
+   text	   data	    bss	    dec	    hex	filename
+   2760	      0	   1632	   4392	   1128	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+Finished building: Crane_Project_Org.list
+ 
+18:31:34 **** Incremental Build of configuration Debug for project Crane_Project_Org ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -I"C:/Users/LENOVO/Desktop/STM32_CraneProject_Original/Crane_Project_Org/myDrivers/Inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Crane_Project_Org.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\LENOVO\Desktop\STM32_CraneProject_Original\Crane_Project_Org\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Crane_Project_Org.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Crane_Project_Org.elf
+ 
+arm-none-eabi-size  Crane_Project_Org.elf 
+arm-none-eabi-objdump -h -S Crane_Project_Org.elf  > "Crane_Project_Org.list"
+   text	   data	    bss	    dec	    hex	filename
+   2772	      0	   1632	   4404	   1134	Crane_Project_Org.elf
+Finished building: default.size.stdout
+ 
+Finished building: Crane_Project_Org.list
+ 

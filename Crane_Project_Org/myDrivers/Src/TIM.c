@@ -15,6 +15,7 @@ void TIM_BaseInit(TIM_HandleTypeDef_t *TIM_Handle)
 	}
 
 	TIM_Handle->Instance->EGR = TIM_EGR_UG;
+	TIM_Handle->Instance->SR &= ~TIM_SR_UIF;			//Avoid fake trigging
 }
 
 void TIM_PWM_ChannelConfig(TIM_TypeDef_t *TIMx, uint8_t channel)
@@ -96,4 +97,20 @@ void TIM_PeriphCmd(TIM_TypeDef_t *TIMx, Functional_State_t state)
 	}
 }
 
+Flag_Status_t TIM_GetFlagStatus(TIM_TypeDef_t *TIMx, uint32_t flag)
+{
+	if(TIMx->SR & flag)
+	{
+		return FLAG_SET;
+	}
+	else
+	{
+		return FLAG_RESET;
+	}
+}
+
+void TIM_ClearFlag(TIM_TypeDef_t *TIMx, uint32_t flag)
+{
+	TIMx->SR &= ~flag;
+}
 

@@ -1,4 +1,6 @@
 ../myDrivers/Src/TIM.c:3:6:TIM_BaseInit	16	static
-../myDrivers/Src/TIM.c:20:6:TIM_PWM_ChannelConfig	16	static
-../myDrivers/Src/TIM.c:72:6:TIM_SetCompare	24	static
-../myDrivers/Src/TIM.c:87:6:TIM_PeriphCmd	16	static
+../myDrivers/Src/TIM.c:21:6:TIM_PWM_ChannelConfig	16	static
+../myDrivers/Src/TIM.c:73:6:TIM_SetCompare	24	static
+../myDrivers/Src/TIM.c:88:6:TIM_PeriphCmd	16	static
+../myDrivers/Src/TIM.c:100:15:TIM_GetFlagStatus	16	static
+../myDrivers/Src/TIM.c:112:6:TIM_ClearFlag	16	static

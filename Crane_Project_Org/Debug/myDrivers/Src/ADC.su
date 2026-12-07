@@ -1,0 +1,3 @@
+../myDrivers/Src/ADC.c:3:6:ADC_Init	16	static
+../myDrivers/Src/ADC.c:24:6:ADC_PeriphCmd	16	static
+../myDrivers/Src/ADC.c:36:10:ADC_ReadChannel	16	static

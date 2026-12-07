@@ -1,4 +1,6 @@
 ../myDrivers/Src/TIM.c:3:6:TIM_BaseInit	2
-../myDrivers/Src/TIM.c:20:6:TIM_PWM_ChannelConfig	3
-../myDrivers/Src/TIM.c:72:6:TIM_SetCompare	3
-../myDrivers/Src/TIM.c:87:6:TIM_PeriphCmd	2
+../myDrivers/Src/TIM.c:21:6:TIM_PWM_ChannelConfig	3
+../myDrivers/Src/TIM.c:73:6:TIM_SetCompare	3
+../myDrivers/Src/TIM.c:88:6:TIM_PeriphCmd	2
+../myDrivers/Src/TIM.c:100:15:TIM_GetFlagStatus	2
+../myDrivers/Src/TIM.c:112:6:TIM_ClearFlag	1

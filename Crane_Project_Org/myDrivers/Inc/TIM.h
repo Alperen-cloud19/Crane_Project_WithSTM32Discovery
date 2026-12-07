@@ -45,6 +45,7 @@ void TIM_BaseInit(TIM_HandleTypeDef_t *TIM_Handle);
 void TIM_PWM_ChannelConfig(TIM_TypeDef_t *TIMx, uint8_t channel);
 void TIM_SetCompare(TIM_TypeDef_t *TIMx, uint8_t channel, uint32_t pulse);
 void TIM_PeriphCmd(TIM_TypeDef_t *TIMx, Functional_State_t state);
-
+Flag_Status_t TIM_GetFlagStatus(TIM_TypeDef_t *TIMx, uint32_t flag);
+void TIM_ClearFlag(TIM_TypeDef_t *TIMx, uint32_t flag);
 
 #endif	/* INC_TIM_H_ */

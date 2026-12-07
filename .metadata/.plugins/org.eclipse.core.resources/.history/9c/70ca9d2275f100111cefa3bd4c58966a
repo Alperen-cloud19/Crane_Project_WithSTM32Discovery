@@ -1,0 +1,17 @@
+#include "ADC.h"
+
+void ADC_Init(ADC_HandleTypeDef_t *ADC_Handle)
+{
+	ADC_COMMON->CCR &= ~(0x3U << ADC_COMMON_CCR_ADCPRE_POS);
+	ADC_COMMON->CCR |= (ADC_Handle->Init.Prescaler << ADC_COMMON_CCR_ADCPRE_POS);
+
+	ADC_Handle->Instance->CR1 &= ~(0x3U << ADC_CR1_RES_POS);
+	ADC_Handle->Instance->CR1 |= ADC_Handle->Init.Resolution;
+
+	ADC_Handle->Instance->CR2 &= ~(0x1U << ADC_CR2_ALIGN_POS);
+
+	ADC_Handle->Instance->CR2 &= ~(0x1U << ADC_CR2_CONT_POS);
+
+	ADC_Handle->Instance->SMPR2 &= (0x7U << ADC_CHANNEL_1)
+
+}
