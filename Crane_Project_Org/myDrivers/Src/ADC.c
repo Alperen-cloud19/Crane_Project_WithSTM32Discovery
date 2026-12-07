@@ -46,3 +46,18 @@ uint16_t ADC_ReadChannel(ADC_TypeDef_t *ADCx, uint8_t channel)
 
 	return (uint16_t)(ADCx->DR);					//Read DR register, EOC register clean automatically
 }
+
+uint16_t ADC_ReadAverage(ADC_TypeDef_t *ADCx, uint8_t channel, uint8_t samples)
+{
+	if(samples == 0)
+	{
+		return 0U;
+	}
+
+	uint32_t sum = 0;
+	for(uint8_t i = 0; i < samples; i++)
+	{
+		sum += ADC_ReadChannel(ADCx, channel);
+	}
+	return (uint16_t)(sum /= samples);
+}

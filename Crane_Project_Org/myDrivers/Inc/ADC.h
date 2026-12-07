@@ -61,5 +61,6 @@ typedef struct
 void ADC_Init(ADC_HandleTypeDef_t *ADC_Handle);
 void ADC_PeriphCmd(ADC_TypeDef_t *ADCx, Functional_State_t state);
 uint16_t ADC_ReadChannel(ADC_TypeDef_t *ADCx, uint8_t channel);
+uint16_t ADC_ReadAverage(ADC_TypeDef_t *ADCx, uint8_t channel, uint8_t samples);
 
 #endif /* INC_ADC_H_ */

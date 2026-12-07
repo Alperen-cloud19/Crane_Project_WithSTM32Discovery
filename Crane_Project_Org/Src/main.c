@@ -1,6 +1,19 @@
 #include "stm32f407xx.h"
 #include <stdint.h>
 
+#define SERVO_MIN_PULSE					(700U)
+#define SERVO_MAX_PULSE					(2400U)
+#define SERVO_CENTER_PULSE				(1500U)
+
+#define JOY_CENTER_X					(2070U)
+#define JOY_CENTER_Y					(2100U)
+#define JOY_DEADZONE					(200U)
+
+#define CRANE_SPEED_DIV					(150U)
+
+
+
+
 __IO uint32_t pclk1 = 0;
 __IO uint32_t pclk2 = 0;
 __IO uint16_t joyX = 0, joyY = 0 ;
